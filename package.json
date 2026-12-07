@@ -1,0 +1,30 @@
+{
+  "name": "gemini-video-editing-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hand-drawn Gemini (哈基米) video editor animation recreated & upgraded with React, SVG and Remotion",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "node scripts/build-preview.mjs",
+    "check": "tsc --noEmit && node --experimental-strip-types --test src/timeline.test.ts",
+    "render": "remotion render src/index.ts GeminiVideoEditing delivery/gemini-video-editing-1080p.mp4 --codec=h264 --crf=18",
+    "cover": "remotion still src/index.ts Cover16x9 delivery/cover-16x9.png --frame=0",
+    "still": "remotion still src/index.ts GeminiVideoEditing delivery/preview.png --frame=1150",
+    "verify": "node scripts/verify-delivery.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.529",
+    "@remotion/player": "4.0.529",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}

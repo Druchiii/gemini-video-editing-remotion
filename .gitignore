@@ -1,0 +1,12 @@
+node_modules/
+dist/
+delivery/
+output/
+.local/
+.env*
+.DS_Store
+*.log
+*.mp4
+*.m4a
+*.wav
+*.mp3
