@@ -95,7 +95,7 @@ npx remotion render src/index.ts GeminiVideoEditing delivery/out.mp4 \
 
 ---
 
-## 致谢与许可
+## 出处与许可
 
-- 原创意参考自 [Motion Face · claude_剪视频过程motion](https://motionface.cc/?recording=e3ee409a-50f7-4b4a-af27-288226e47a57)，基础工程结构参考自开源仓库 [WiseWong6/claude-video-editing-remotion](https://github.com/WiseWong6/claude-video-editing-remotion)（MIT），在此基础上重写了角色形象、物理动效、全屏故障、滑条实时联动、星光念力、片头片尾包装与 1080p 封面合成。
+- 原视频创意出处：[Motion Face · claude_剪视频过程motion](https://motionface.cc/?recording=e3ee409a-50f7-4b4a-af27-288226e47a57)
 - 代码采用 [MIT License](LICENSE) 开源；字体遵循 [SIL OFL 1.1](public/OFL.txt)；[Remotion](https://www.remotion.dev/license) 个人与 3 人以内团队免费，商业大团队使用请遵循其官方许可。
